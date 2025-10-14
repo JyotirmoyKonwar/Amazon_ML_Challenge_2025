@@ -1,0 +1,35 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+
+
+# Prevent files that caused the push error from being tracked
+dataset/preped_train.csv
+dataset/train.csv
+dataset/test.csv
+Qwen_lora_model.zip
+content/lora_model/adapter_model.safetensors
+dataset/preped_test.csv
+
+# General patterns to prevent similar issues in the future
+*.zip
+*.safetensors
+# You might want to be more specific with CSVs if you have small ones
+# *.csv
+# Your original contents...
+
+# Add the large files to ensure they are never staged again
+dataset/train.csv
+dataset/test.csv
+dataset/preped_train.csv
+Qwen_lora_model.zip
+content/lora_model/adapter_model.safetensors
+dataset/preped_test.csv
